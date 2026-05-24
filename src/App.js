@@ -40,38 +40,38 @@ function App() {
             <div className='fixed md:static bg-main-bg dark:bg-main-dark-bg navbar w-full'>
               <Navbar />
             </div>
+
+
+            <div>
+              <Routes>
+                {/* Dashboard  */}
+                <Route path='/' element={<Ecommerce />} />
+                <Route path='/Ecommerce' element={<Ecommerce />} />
+
+                {/* Pages  */}
+                <Route Path='/orders' element={<Orders />} />
+                <Route Path='/employees' element={<Employees />} />
+                <Route Path='/customers' element={<Customers />} />
+
+                {/* Apps  */}
+                <Route Path='/kanban' element={<Kanban />} />
+                <Route Path='/editor' element={<Editor />} />
+                <Route Path='/calendar' element={<Calendar />} />
+                <Route Path='/color-picker' element={<ColorPicker />} />
+
+                {/* Charts  */}
+                <Route Path='/line' element={<Line />} />
+                <Route Path='/area' element={<Area />} />
+                <Route Path='/bar' element={<Bar />} />
+                <Route Path='/pie' element={<Pie />} />
+                <Route Path='/financial' element={<Financial />} />
+                <Route Path='/color-mapping' element={<ColorMapping />} />
+                <Route Path='/pyramid' element={<Pyramid />} />
+                <Route Path='/stacked' element={<Stacked />} />
+
+              </Routes>
+            </div>
           </div>
-
-          <div>
-            <Routes>
-              {/* Dashboard  */}
-              <Route path='/' element={<Ecommerce />} />
-              <Route path='/Ecommerce' element={<Ecommerce />} />
-
-              {/* Pages  */}
-              <Route Path='/orders' element={<Orders />} />
-              <Route Path='/employees' element={<Employees />} />
-              <Route Path='/customers' element={<Customers />} />
-
-              {/* Apps  */}
-              <Route Path='/kanban' element={<Kanban />} />
-              <Route Path='/editor' element={<Editor />} />
-              <Route Path='/calendar' element={<Calendar />} />
-              <Route Path='/color-picker' element={<ColorPicker />} />
-
-              {/* Charts  */}
-              <Route Path='/line' element={<Line />} />
-              <Route Path='/area' element={<Area />} />
-              <Route Path='/bar' element={<Bar />} />
-              <Route Path='/pie' element={<Pie />} />
-              <Route Path='/financial' element={<Financial />} />
-              <Route Path='/color-mapping' element={<ColorMapping />} />
-              <Route Path='/pyramid' element={<Pyramid />} />
-              <Route Path='/stacked' element={<Stacked />} />
-
-            </Routes>
-          </div>
-
 
 
         </div>
