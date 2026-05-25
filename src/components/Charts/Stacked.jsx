@@ -20,13 +20,14 @@ import {
 const Stacked = ({ width, height }) => {
   return (
     <ChartComponent
-      id='stack-chart'
+      id='charts'
       width={width}
       height={height}
       primaryXAxis={stackedPrimaryXAxis}
       primaryYAxis={stackedPrimaryYAxis}
       chartArea={{ border: { width: 0 } }}
       tooltip={{ enable: true }}
+      legendSettings={{ background: "white" }}
     >
 
       <Inject
