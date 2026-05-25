@@ -50,25 +50,25 @@ function App() {
                 <Route path='/Ecommerce' element={<Ecommerce />} />
 
                 {/* Pages  */}
-                <Route Path='/orders' element={<Orders />} />
-                <Route Path='/employees' element={<Employees />} />
-                <Route Path='/customers' element={<Customers />} />
+                <Route path='/orders' element={<Orders />} />
+                <Route path='/employees' element={<Employees />} />
+                <Route path='/customers' element={<Customers />} />
 
                 {/* Apps  */}
-                <Route Path='/kanban' element={<Kanban />} />
-                <Route Path='/editor' element={<Editor />} />
-                <Route Path='/calendar' element={<Calendar />} />
-                <Route Path='/color-picker' element={<ColorPicker />} />
+                <Route path='/kanban' element={<Kanban />} />
+                <Route path='/editor' element={<Editor />} />
+                <Route path='/calendar' element={<Calendar />} />
+                <Route path='/color-picker' element={<ColorPicker />} />
 
                 {/* Charts  */}
-                <Route Path='/line' element={<Line />} />
-                <Route Path='/area' element={<Area />} />
-                <Route Path='/bar' element={<Bar />} />
-                <Route Path='/pie' element={<Pie />} />
-                <Route Path='/financial' element={<Financial />} />
-                <Route Path='/color-mapping' element={<ColorMapping />} />
-                <Route Path='/pyramid' element={<Pyramid />} />
-                <Route Path='/stacked' element={<Stacked />} />
+                <Route path='/line' element={<Line />} />
+                <Route path='/area' element={<Area />} />
+                <Route path='/bar' element={<Bar />} />
+                <Route path='/pie' element={<Pie />} />
+                <Route path='/financial' element={<Financial />} />
+                <Route path='/color-mapping' element={<ColorMapping />} />
+                <Route path='/pyramid' element={<Pyramid />} />
+                <Route path='/stacked' element={<Stacked />} />
 
               </Routes>
             </div>
